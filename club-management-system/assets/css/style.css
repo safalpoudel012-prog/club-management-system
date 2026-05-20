@@ -1,0 +1,108 @@
+body {
+    font-family: Arial;
+    background: #f4f6f9;
+    margin: 0;
+    padding: 0;
+}
+
+h2 {
+    text-align: center;
+    color: #2c3e50;
+    margin-top: 20px;
+}
+
+.container {
+    width: 85%;
+    margin: auto;
+}
+
+.card {
+    background: white;
+    padding: 15px;
+    margin: 15px 0;
+    border-radius: 10px;
+    box-shadow: 0px 0px 10px #ccc;
+}
+
+a {
+    display: inline-block;
+    padding: 8px 12px;
+    background: #3498db;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    margin: 5px;
+}
+
+a:hover {
+    background: #2980b9;
+}
+
+form {
+    text-align: center;
+    margin-top: 30px;
+}
+
+input, textarea {
+    padding: 10px;
+    margin: 5px;
+    width: 260px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+button {
+    padding: 10px 20px;
+    background: #27ae60;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #1e8449;
+}
+
+/* Navbar */
+.navbar {
+    background: #2c3e50;
+    padding: 15px;
+    text-align: center;
+}
+
+.navbar a {
+    background: #3498db;
+    color: white;
+    padding: 8px 12px;
+    margin: 5px;
+    border-radius: 5px;
+}
+
+.navbar a:hover {
+    background: #1abc9c;
+}
+.dashboard {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.dash-card {
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0px 0px 10px #ccc;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.dash-card:hover {
+    transform: translateY(-5px);
+    background: #f0f8ff;
+}
+
+.dash-card h3 {
+    margin-bottom: 10px;
+}
